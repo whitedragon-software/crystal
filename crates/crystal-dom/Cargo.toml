@@ -1,0 +1,8 @@
+[package]
+name = "crystal-dom"
+version = "0.2.0"
+edition = "2021"
+description = "Crystal's arena-backed document object model (Document/Element/Text/Comment nodes with parent/child links)."
+license = "MIT OR Apache-2.0"
+
+[dependencies]

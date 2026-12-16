@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/crystal-dom",
+    "crates/crystal-html",
+    "crates/crystal-cli",
+]
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
